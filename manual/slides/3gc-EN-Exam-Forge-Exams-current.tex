@@ -1,34 +1,33 @@
 %% Included in decks: slidemage-manual
 %%
 
-% Exam Forge plugin, manual slide 3 of 3 (2026-12-06): assembling, freezing and correcting an exam.
+% Exam Forge plugin, manual slide 3 of 3 (2026-12-07): from the bank to an exam (Exam tab), and the exports.
 \setSlideVersion{1-0-0+}
-\begin{standardframe}{Exam Forge: assembling an exam}
+\begin{standardframe}{Exam Forge: from the bank to an exam}
 	\small
 	\begin{columns}[T,onlytextwidth]
-		\begin{column}{0.49\linewidth}
+		\begin{column}{0.45\linewidth}
+			{\setlength{\fboxsep}{0pt}\fcolorbox{c_primary_gray}{white}{\includegraphics[width=\dimexpr\linewidth-0.8pt\relax]{media/extensions/plugin-exam-forge/exam-forge-exam.png}}}
+			\par\medskip
 			\shrinklists{1}
-			\textbf{In the \emph{Exam} tab}
-			\begin{enumerate}
-				\item Set how many easy and hard questions each topic gets
-				\item Review the proposal and swap questions you do not want
-				\item \emph{Approve and freeze}: the exam is fixed
-			\end{enumerate}
-			Easy questions are worth 12 points and 2.5 minutes, hard ones 24 points and 5 minutes
+			\textbf{Export} (top right; the files hold the answers)
+			\begin{itemize}
+				\item \emph{Moodle quiz (XML)}: reviewed revision-quiz questions
+				\item \emph{Question table (CSV)}, \emph{Question page (HTML)}: all questions
+			\end{itemize}
 		\end{column}
-		\begin{column}{0.47\linewidth}
+		\begin{column}{0.51\linewidth}
 			\shrinklists{1}
-			\textbf{What freezing writes}
-			\begin{itemize}
-				\item A manifest in the bank folder
-				\item A copy of the exam and a private answer key, as HTML
-			\end{itemize}
-			\textbf{Afterwards}
-			\begin{itemize}
-				\item \emph{Record a correction\ldots} logs a change made after the exam was frozen
-				\item A bank shared between computers: update Exam Forge on all of them, since older versions
-				      cannot read newer banks
-			\end{itemize}
+			\textbf{The \emph{Exam} tab, in three steps}
+			\begin{enumerate}
+				\item \emph{Counts}: easy and hard questions per topic; optionally skip questions used in the last
+				      exams. \emph{Propose exam} picks reviewed exam questions at random
+				\item \emph{Review \& swap}: replace single questions you do not want
+				\item \emph{Freeze \& save}: \emph{Approve and freeze} writes a manifest to the bank folder, a copy
+				      of the exam and a private answer key (HTML)
+			\end{enumerate}
+			Easy questions count 12 points and 2.5 minutes, hard ones 24 points and 5 minutes.
+			\emph{Record a correction\ldots} logs a change after freezing
 		\end{column}
 	\end{columns}
 \end{standardframe}

@@ -177,3 +177,11 @@ v0.14.0 (2026-11-24, slide references): Exam Forge tells SlideMage when a questi
 NEW: Requires SlideMage 1.0 or newer.
 - Replacing a duplicate slide by its original is refused while a question in a bank of this project links to it. The message names the bank and the question.
 - If a remembered bank folder is missing or a question file is unreadable, SlideMage refuses too and names the folder.
+
+v0.14.1 (2026-12-06, manual slides): Exam Forge brings three slides for the SlideMage manual.
+
+NEW: Three slides about Exam Forge in the SlideMage manual.
+- The question bank and its questions.
+- Drafting with AI, answer rules and the exports.
+- Assembling, freezing and correcting an exam.
+- SlideMage 1.3 and later adds them to the manual while the plugin is installed; older SlideMage installs the plugin without them.

@@ -185,3 +185,11 @@ NEW: Three slides about Exam Forge in the SlideMage manual.
 - Drafting with AI, answer rules and the exports.
 - Assembling, freezing and correcting an exam.
 - SlideMage 1.3 and later adds them to the manual while the plugin is installed; older SlideMage installs the plugin without them.
+
+v0.14.2 (2026-12-07, manual slides rewritten): Exam Forge's slides in the SlideMage manual say what it is for and how to use it, with pictures of its window.
+
+NEW: The three slides about Exam Forge in the SlideMage manual are rewritten.
+- What Exam Forge is for, with a picture of the Questions tab.
+- Writing and reviewing questions, keeping them current, and drafting with AI.
+- From the bank to an exam in the Exam tab, with its picture, and the exports.
+- The pictures come with descriptions for screen readers.

@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "images": {
+    "media/extensions/plugin-exam-forge/exam-forge-questions.png": {
+      "role": "informative",
+      "status": "auto",
+      "short": "The Exam Forge window's Questions tab: topics on the left, the slides of a topic in the middle, and the questions of a slide on the right.",
+      "long": "Screenshot of the Questions tab of the Exam Forge window, in dark mode. The left column lists All slides, the topics Probability and Algebra with their numbers of slides and questions, a New topic button and, under Review, Needs attention with one AI draft and one question off the answer rules. The middle column shows the slides of the topic Probability; the first, Probability basics, has two questions, one of them an AI draft. The right column shows that slide with a Write question button and its two questions: one marked Reviewed, Revision quiz and Easy, the other Draft, Revision quiz and AI draft. At the top right are the buttons Check slides and Export.",
+      "source": "Screenshot of Exam Forge.",
+      "takeaway_default": "",
+      "drafted_by": "claude-opus-5.5 (manual slides)"
+    },
+    "media/extensions/plugin-exam-forge/exam-forge-exam.png": {
+      "role": "informative",
+      "status": "auto",
+      "short": "The Exam tab of Exam Forge: easy and hard question counts per topic, and a Propose exam button.",
+      "long": "Screenshot of the Exam tab of the Exam Forge window, in dark mode, at step 1 of three steps (Counts, Review and swap, Freeze and save). Under New exam, a note says that only reviewed exam questions are picked and that an easy question is worth 12 points and 2.5 minutes, a hard one 24 points and 5 minutes. For each topic, Probability and Algebra, there are fields for the number of easy and hard questions, with the number of reviewed questions available below. A field skips questions used in the last exams. Totals of questions, points and minutes are shown, all zero, with the hint to choose at least one question, above a Propose exam button.",
+      "source": "Screenshot of Exam Forge.",
+      "takeaway_default": "",
+      "drafted_by": "claude-opus-5.5 (manual slides)"
+    }
+  }
+}

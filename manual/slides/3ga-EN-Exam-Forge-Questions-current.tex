@@ -1,34 +1,27 @@
 %% Included in decks: slidemage-manual
 %%
 
-% Exam Forge plugin, manual slide 1 of 3 (2026-12-06): what the plugin does, the question bank and its questions.
+% Exam Forge plugin, manual slide 1 of 3 (2026-12-07): what the plugin is for, with its Questions window.
 % Synced into a project's manual (Part C, "Your plugins") while the plugin is installed.
 \setSlideVersion{1-0-0+}
-\begin{standardframe}{Exam Forge: questions for a deck}
+\begin{standardframe}{Exam Forge: exam questions that stay with your slides}
 	\small
-	The \emph{Exam Forge} plugin keeps exam questions linked to the slides they test, and assembles exams from
-	them. \emph{Deck} $\rightarrow$ \emph{Exam Forge\ldots} opens its window, tabs \emph{Questions} and \emph{Exam}.
+	\emph{Exam Forge} keeps a bank of exam questions for a deck, each linked to the slides it tests, and builds
+	exams from them. \emph{Deck} $\rightarrow$ \emph{Exam Forge\ldots} opens it.
 	\par\medskip
 	\begin{columns}[T,onlytextwidth]
-		\begin{column}{0.49\linewidth}
+		\begin{column}{0.33\linewidth}
 			\shrinklists{1}
-			\textbf{The question bank}
 			\begin{itemize}
-				\item A folder you choose on first use (\emph{Settings} $\rightarrow$ \emph{Exam Forge},
-				      \emph{Change folder\ldots}); it holds answer keys: keep it private
-				\item Group slides into topics; a question takes the topic of its first linked slide
-				\item A slide a question links to cannot be replaced as a duplicate
+				\item You change a slide: its questions are flagged for review
+				\item An exam asks only what you taught, in the share of each topic you set
+				\item AI help is off by default and labeled on every question it touched
 			\end{itemize}
 		\end{column}
-		\begin{column}{0.47\linewidth}
-			\shrinklists{1}
-			\textbf{A question}
-			\begin{itemize}
-				\item Multiple choice or open answer, easy or hard, for a revision quiz or an exam
-				\item Images with descriptions, and a note for teaching assistants (it appears in the exam)
-				\item Every save is a draft revision; \emph{Mark reviewed} needs a linked slide
-				\item Changed slides are flagged: \emph{Review changes} compares old and new text
-			\end{itemize}
+		\begin{column}{0.64\linewidth}
+			{\setlength{\fboxsep}{0pt}\fcolorbox{c_primary_gray}{white}{\includegraphics[width=\dimexpr\linewidth-0.8pt\relax]{media/extensions/plugin-exam-forge/exam-forge-questions.png}}}
+			\par\smallskip
+			{\footnotesize Topics, the slides of the chosen topic, and the questions of the chosen slide}
 		\end{column}
 	\end{columns}
 \end{standardframe}

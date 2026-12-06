@@ -1,6 +1,6 @@
 id = "exam-forge"
 name = "Exam Forge"
-version = "0.14.0"
+version = "0.14.1"
 api_version = 1
 requires_slidemage = ">=1.0"
 summary = "Exam questions linked to the material you taught, with clearly documented AI use. Review, export, assemble exams."
@@ -9,3 +9,8 @@ homepage = "https://github.com/slidemage/slidemage-plugin-exam-forge"
 license = "GPL-3.0-or-later"
 needs = []
 network = []
+# The plugin's slides in the SlideMage manual (manual/, SlideMage 1.3 and later): its id block, then the slides in deck order.
+manual_block = "3g"
+manual_slides = ["3ga-EN-Exam-Forge-Questions",
+                 "3gb-EN-Exam-Forge-AI-Export",
+                 "3gc-EN-Exam-Forge-Exams"]
